@@ -1,0 +1,500 @@
+<html>
+
+<head>
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0">
+  <title>Bharat Bhatt-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+</head>
+
+<body class="dark">
+  <div class="header">
+    
+    <div class="i">
+      <div><img src="img/bharat.jpeg" class="port"></div>
+      <div>
+        <a href="img/resumeb.pdf" class="resbox" data-aos="zoom-in" download="resumeb.pdf"> Download Resume</a>
+        <a class="resbox1" href="resumeb.pdf" download title="Download Resume">
+          <i class="fas fa-download"></i>
+        </a>
+      </div>
+      <div>
+        <a class="hire" onclick="hm()">Hire me</a>
+        <a class="hire1" onclick="hm()" title="Hire Me">
+          <i class="fas fa-user-tie"></i>
+        </a>
+      </div>
+      <div><i class="fa-solid fa-bars" id="aa" onclick="Open()"></i>
+        <i class="fa-solid fa-xmark" id="cls" onclick="Close()" style="display: none"></i>
+      </div>
+
+    </div>
+
+    <div id="uni">
+      <nav id="_uni">
+        <input type="radio" id="in" name="nav" checked>
+        <label for="in" onclick="Close(), int()">Intro</label>
+        <input type="radio" id="pj" name="nav">
+        <label for="pj" onclick="Close(), pro()">Projects</label>
+        <input type="radio" id="abm" name="nav">
+        <label for="abm" onclick="Close() ,abt()">About</label>
+        <!-- <input type="radio" id="rse" name="nav">
+        <label for="rse" onclick="Close(),res()">Resume</label> -->
+        <input type="radio" id="contt" name="nav">
+        <label for="contt" onclick="Close(),con()">Contact</label>
+
+      </nav>
+    </div>
+    <div id="main">
+      <!-- <p class="port">MY PORTFOLIO</p> -->
+      <div><img src="img/bharat.jpeg" class="port"></div>
+      <!-- <div><button class="toggle-btn" onclick="toggleTheme()">☀️</button></div> -->
+      <div><a href="img/resumeb.pdf" class="resbox" data-aos="zoom-in" download="resumeb.pdf"><i
+            class="fa-solid fa-file-pdf"></i> Download Resume</a></div>
+      <div><a class="hire" onclick="hm()">Hire me</a></div>
+      <div><input type="radio" id="int" name="nav" checked>
+        <label for="int" onclick="int()">Intro</label>
+      </div>
+      <div><input type="radio" id="pjt" name="nav">
+        <label for="pjt" onclick="pro()">Projects</label>
+      </div>
+      <div><input type="radio" id="ab" name="nav">
+        <label for="ab" onclick="abt()">About</label>
+      </div>
+      <!-- <input type="radio" id="re" name="nav">
+      <label for="re" onclick="res()">Resume</label> -->
+      <div><input type="radio" id="cont" name="nav">
+        <label for="cont" onclick="con()">Contact</label>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="n" data-aos="fade-up">
+
+
+    <div class="typing name">
+      <!-- <span id="fixed"></span> -->
+       
+          <span class='_na'>Hi, It's </span><br>
+          <span class='_user'>Bharat Bhatt</span><br>
+          <span class='_na1'>I am a </span>
+      <span id="typed"></span>
+    </div>
+
+    <!-- Typed.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script>
+      var typed = new Typed('#typed', {
+        strings: [
+
+          "<span class='_user1'>Web Developer</span>",
+          "<span class='_user1'>UI/UX Designer</span>",
+          "<span class='_user1'>Video Editor</span>"
+        
+        ],
+        typeSpeed: 60,
+        backSpeed: 40,
+        loop: true
+      });
+    </script>
+
+    <div class="pic">
+      <!-- <img id="img" src="img/bharat.jpeg" alt="" /> -->
+        <img id="img" src="img/bharat.jpeg" alt=""/>
+      
+    </div>
+  </div>
+
+
+  <div class="about" id="pro">
+    <h2 align="center" class="ame">🚀 Projects</h2>
+    <div class="_text">
+      <div class="box" data-aos="zoom-in">
+        <div class="ap">E-Medical Service Website</div>
+        <div class="pimg"><img src="img/image2.png" class="ap1"></div>
+        <div class="nig">
+          A responsive web app for uploading medical reports, booking doctor consultations, and accessing health
+          services . Built using HTML, CSS, and JavaScript,Php and Mysql.
+        </div>
+        <div class="lang" onclick="pro1()">
+          View Project →
+        </div>
+      </div>
+      <div class="box" data-aos="zoom-in">
+        <div class="ap">Food Odering Website</div>
+        <div class="pimg"><img src="img/image6.png" class="ap1"></div>
+        <div class="nig">
+          A responsive web application for ordering food, including menu browsing, cart management, and checkout features. Built with HTML, CSS, and JavaScript.
+        </div>
+        <div class="lang" onclick="pro6()">View Project →</div>
+      </div>
+      <div class="box" data-aos="zoom-in">
+        <div class="ap">Event Management Website</div>
+        <div class="pimg"><img src="img/image7.png" class="ap1"></div>
+        <div class="nig">
+          A responsive web application for managing events, including registration, scheduling, and communication features. Built with HTML, CSS, and JavaScript.
+        </div>
+        <div class="lang" onclick="pro7()">View Project →</div>
+      </div>
+      <div class="box" data-aos="zoom-in">
+        <div class="ap">E-Commerce Website</div>
+        <div class="pimg"><img src="img/image4.png" class="ap1"></div>
+        <div class="nig">
+          3 Men's Suits offers a wide selection of men's suits, from casual two-piece sets to formal tuxedos, all at
+          affordable prices. With a focus on quality and customer service.
+        </div>
+        <!-- <a href=""><button>Open</button></a> -->
+        <div class="lang" onclick="pro5()">View Project →</div>
+      </div>
+
+      <div class="box" data-aos="zoom-in">
+        <div class="ap">Amazon Clone</div>
+        <div class="pimg"><img src="img/image.png" class="ap1"></div>
+        <div class="nig">
+          A responsive e-commerce website replicating Amazon's core features, built using HTML, CSS, and
+          JavaScript.Designed to demonstrate proficiency in front-end development.
+        </div>
+        <div class="lang" onclick="pro2()">View Project →</div>
+      </div>
+      <div class="box" data-aos="zoom-in">
+        <div class="ap">WhatsApp clone</div>
+        <div class="pimg"><img src="img/imag1.png" class="ap1"></div>
+        <div class="nig">
+          A responsive web application replicating WhatsApp's core features using HTML, CSS, and JavaScript. It includes
+          chat interface, contact list, and messages. 
+        </div>
+        <div class="lang" onclick="pro3()">View Project →</div>
+      </div>
+      
+      <!-- <div class="box" data-aos="zoom-in" onclick="pro4()">
+        <div><a class="ap">Calculator</a></div>
+        <div class="pimg"><img src="img/image3.png" class="ap1"></div> 
+        <div class="nig">
+          <b class="lang">HTML</b><b class="lang">CSS</b><b class="lang">JAVASCRIPT</b>
+        </div>
+      </div> -->
+    </div>
+    <!-- <center> -->
+      <!-- <div><a href="more.html"><button data-aos="zoom-in" class="batt">More Projects</button></a></div> -->
+  </div>
+  <div class="about" id="abme">
+    <!-- <h2 align="center" class="ame"></h2> -->
+    <div class="_text1">
+      <div class="com" data-aos="fade-up">
+
+        <p class="hi">
+          Hello there 👋, I am <user class="user">Bharat Bhatt</user>, a BCA graduate and Web Developer with practical
+          experience in designing and developing responsive, user-friendly websites. I have a strong foundation in HTML,
+          CSS, JavaScript, PHP, and MySQL, along with hands-on experience with Shopify, WordPress, Git, and GitHub.
+
+          Currently, I am working as a Business Development Associate at Accresense Technology, where I contribute to
+          website design and development, lead generation, data mining, SEO, social media marketing, and video editing.
+          This experience has helped me strengthen both my technical and professional skills while working on real-world
+          business requirements.
+
+          I have worked on several projects, including E-Medical Services, Shopify-based e-commerce websites, and
+          restaurant and café websites. Through these projects, I have gained practical experience in responsive design,
+          UI/UX optimization, database management, debugging, and website performance improvement.
+
+          I am passionate about web development and continuously strive to expand my skills by learning modern
+          technologies and taking on new challenges. My goal is to contribute to meaningful projects, deliver
+          high-quality digital experiences, and continue growing as a professional web developer.
+
+        </p>
+
+      </div>
+      <h1 class="tech">Technologies</h1>
+      <div class="mytech" data-aos="fade-up">
+        <div class="mylang">
+          <div class="tec1" id="htm" onclick="html()"><img src="img/VS.svg" alt=""></div>
+          <div>
+            <p>Visual Studio Code</p>
+          </div>
+        </div>
+
+        <div class="mylang">
+          <div class="tec1" id="css" onclick="cs()"><img src="img/Git.svg" alt=""></div>
+          <div>
+            <p>Git</p>
+          </div>
+        </div>
+        <div class="mylang">
+          <div class="tec1" id="jav" onclick="js()"><img src="img/Canva.svg" alt=""></div>
+          <div>
+            <p>Canva</p>
+          </div>
+        </div>
+
+        <div class="mylang">
+            <div class="tec1" id="w" onclick="wp()"><img src="img/WP.svg" alt=""></div>
+          <div>
+            <p>WORDPRESS</p>
+          </div>
+        </div>
+        <div class="mylang">
+          <div class="tec1" id="php" onclick="ph()"><img src="img/HTML.svg" alt=""></div>
+          <div>
+            <p>HTML</p>
+          </div>
+        </div>
+        <div class="mylang">
+          <div class="tec1" id="mys" onclick="mysq()"><img src="img/CSS.svg" alt=""></div>
+          <div>
+            <p>CSS</p>
+          </div>
+        </div>
+        <div class="mylang">
+          <div class="tec1" id="cl" onclick="ca()"><img src="img/JS.svg" alt=""></div>
+          <div>
+            <p>JAVASCRIPT</p>
+          </div>
+        </div>
+        <div class="mylang">
+          <div class="tec1" id="cll" onclick="caa()"><img src="img/PHP.svg" alt=""></div>
+          <div>
+            <p>PHP</p>
+          </div>
+        </div>
+        <div class="mylang">
+          <div class="tec1" id="ja" onclick="java()"><img src="img/MYSQL.svg" alt=""></div>
+          <div>
+            <p>MYSQL</p>
+          </div>
+        </div>
+        <div class="mylang">
+          <div class="tec1" id="p" onclick="py()"><img src="img/C.svg" alt=""></div>
+          <div>
+            <p>C</p>
+          </div>
+        </div>
+          <div class="mylang">
+            <div class="tec1" id="gi" onclick="git()"><img src="img/C++.svg" alt=""></div>
+          <div>
+            <p>C++</p>
+          </div>
+        </div>
+          <div class="mylang">
+            <div class="tec1" id="s" onclick="sp()"><img src="img/Java.svg" alt=""></div>
+          <div>
+            <p>JAVA</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+  </div>
+
+  <!-- <h2 align="center" class="ame"></h2> -->
+  <!-- <div class="about" id="res">
+    <div class="_text2">
+      <object data-aos="fade-up" class="pdf-viewer" data="img/resumeb.pdf" type="application/pdf"></object><br>
+
+      </div>
+    </div>
+  </div> -->
+  <!-- <div class="m"> -->
+
+  <div class="about" id="coon">
+
+
+    <form method="post" name="con_form" id="contact-form">
+      <div class="_text3" data-aos="fade-up">
+        <div><input type="text" name="from_name" id="nam" class="in1" required />
+          <label class="lab" for="nam">Name</label>
+        </div>
+        <div><input type="email" name="from_email" id="na" class="in1" required />
+          <label class="lab" for="na">Email</label>
+        </div>
+        <!-- <label for="mess">Message:</label><br /> -->
+        <!-- <input type="text" id="mess" name="message" class="in2" value="Your message" required /><br /> -->
+
+        <input type="submit" class="in3" value="Submit">
+      </div>
+    </form>
+
+  </div>
+
+  <div class="footer">
+    <div class="facebook"><a href="https://www.facebook.com/bharat.bhatt.94651774/"><i
+          class="fa-brands fa-facebook i1"></i></a></div>
+    <div class="github"><a href="https://github.com/bharatbhatt101"><i class="fa-brands fa-github i1"></i></a></div>
+    <div class="gmail"><a href="mailto:bharatbhatt2003bk@gmail.com"><i class="fa-solid fa-envelope i1"></i></a></div>
+    <div><button class="toggle-btn" onclick="toggleTheme()">☀️</button></div>
+  </div>
+  <!-- </div> -->
+</body>
+
+<script>
+  function Open() {
+    uni.style.display = "inline-block";
+    _uni.style.display = "inline-block";
+    aa.style.display = "none";
+    cls.style.display = "inline-block";
+    body.style.background = "transparent";
+  }
+
+  function Close() {
+    uni.style.display = "none";
+    _uni.style.display = "none";
+    aa.style.display = "inline-block";
+    cls.style.display = "none";
+  }
+
+  function html() {
+    htm.style.background = "#E34F26";
+  }
+
+  function cs() {
+    css.style.background = "#2965F1";
+  }
+
+  function js() {
+    jav.style.background = "#264DE4";
+    jav.style.color = "#fffff";
+  }
+
+  function ph() {
+    php.style.background = "purple";
+  }
+
+  function mysq() {
+    mys.style.background = "orange";
+  }
+
+  function ca() {
+    cl.style.background = "#5C6BC0";
+  }
+
+  function caa() {
+    cll.style.background = "#004482";
+  }
+
+  function java() {
+    ja.style.background = "#5382A1";
+  }
+  function py() {
+    p.style.background = "#FFD43B";
+  }
+
+  function git() {
+    gi.style.background = "white";
+    gi.style.color = "black";
+  }
+  function wp() {
+    w.style.background = "#444140";
+
+  }
+  function sp() {
+    s.style.background = "#5E8E3E";
+    // gi.style.color = "black";
+  }
+
+  function hm() {
+
+    window.location.href = "https://www.linkedin.com/in/bharatbhatt444/";
+  }
+
+  function pro1() {
+    window.location.href = "https://bharatbhattemedical.wuaze.com";
+  }
+
+  function pro2() {
+    window.location.href = "https://bharatbhatt101.github.io/amazon.in/";
+  }
+
+  function pro3() {
+    window.location.href = "https://bharatbhatt101.github.io/whatsapp.in/";
+  }
+
+  function pro4() {
+    window.location.href = "https://bharatbhatt101.github.io/calculator.in/";
+  }
+  function pro5() {
+    window.location.href = "https://3mensuit.com/";
+  }
+  function pro6() {
+    window.location.href = "https://bharatbhatt101.github.io/DineEase/";
+  }
+  function pro7() {
+    window.location.href = "https://bharatbhatt101.github.io/EventHub/";
+  }
+
+  function messg() {
+    window.location.href = "mailto:bharatbhatt2003bk@gmail.com";
+  }
+
+
+  function int() {
+    window.location.href = "#";
+  }
+  function pro() {
+    window.location.href = "#pro";
+  }
+  function abt() {
+    window.location.href = "#abme";
+  }
+  function res() {
+    window.location.href = "#res";
+  }
+  function con() {
+    window.location.href = "#coon";
+  }
+
+
+  const savedTheme = localStorage.getItem("theme") || "dark";
+  document.body.className = savedTheme;
+
+  const btn = document.querySelector(".toggle-btn");
+  btn.textContent = savedTheme === "dark" ? "☀️" : "🌙";
+
+  function toggleTheme() {
+    if (document.body.classList.contains("light")) {
+      document.body.className = "dark";
+      btn.textContent = "☀️";
+      localStorage.setItem("theme", "dark");
+    } else {
+      document.body.className = "light";
+      btn.textContent = "🌙";
+      localStorage.setItem("theme", "light");
+    }
+  }
+
+
+  AOS.init();
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  (function () {
+    emailjs.init("wvRCZ9dmxUHP2dxQ9"); // Replace with your EmailJS User ID
+  })();
+
+  document.getElementById("contact-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    emailjs.sendForm("service_lsr4sil", "template_yb11sqp", this)
+      .then(() => {
+        alert("✅ Message sent successfully!");
+        this.reset();
+      }, (err) => {
+        alert("❌ Failed to send message. Please try again later.");
+        console.error("EmailJS Error:", err);
+      });
+  });
+</script>
+
+
+</html>
